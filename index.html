@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mingkun | BSU Academic Profile</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --neon-blue: #00f3ff;
+            --neon-pink: #bc13fe;
+            --sport-green: #ccff00;
+            --bg-dark: #0a0a12;
+            --card-bg: #151520;
+            --text-main: #e0e0e0;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            font-family: 'Rajdhani', sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+            background-image: 
+                linear-gradient(rgba(0, 243, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 243, 255, 0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+
+        /* --- Header / Hero Section --- */
+        header {
+            padding: 4rem 2rem;
+            text-align: center;
+            border-bottom: 2px solid var(--neon-blue);
+            position: relative;
+        }
+
+        h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 4rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: #fff;
+            text-shadow: 0 0 10px var(--neon-blue), 0 0 20px var(--neon-blue);
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            color: var(--sport-green);
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .uni-tag {
+            background: var(--neon-pink);
+            color: #fff;
+            padding: 5px 15px;
+            font-size: 0.9rem;
+            display: inline-block;
+            transform: skew(-20deg);
+            margin-top: 1rem;
+            font-weight: bold;
+        }
+
+        /* --- Navigation --- */
+        nav {
+            display: flex;
+            justify-content: center;
+            background: rgba(0,0,0,0.8);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(5px);
+            border-bottom: 1px solid var(--neon-pink);
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 1rem 2rem;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.9rem;
+            transition: 0.3s;
+            text-transform: uppercase;
+        }
+
+        nav a:hover {
+            background: var(--neon-blue);
+            color: #000;
+            box-shadow: 0 0 15px var(--neon-blue);
+        }
+
+        /* --- Main Layout --- */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        section {
+            margin-bottom: 4rem;
+            opacity: 0;
+            animation: fadeIn 1s forwards;
+        }
+
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+
+        h2 {
+            font-family: 'Orbitron', sans-serif;
+            border-left: 5px solid var(--sport-green);
+            padding-left: 15px;
+            margin-bottom: 1.5rem;
+            color: var(--neon-blue);
+            font-size: 2rem;
+        }
+
+        /* --- Card Styles --- */
+        .card {
+            background: var(--card-bg);
+            border: 1px solid #333;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            position: relative;
+            transition: 0.3s;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 95% 100%, 0 100%);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--neon-blue);
+            box-shadow: 0 0 15px rgba(0, 243, 255, 0.2);
+        }
+
+        .paper-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        .paper-meta {
+            color: var(--sport-green);
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        /* --- Stats Grid (Interests) --- */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+
+        .stat-box {
+            border: 2px solid var(--neon-pink);
+            padding: 1rem;
+            text-align: center;
+            background: rgba(188, 19, 254, 0.1);
+        }
+
+        .stat-value {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #fff;
+        }
+        
+        .stat-label {
+            color: var(--neon-blue);
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+        }
+
+        /* --- Footer --- */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            border-top: 1px solid #333;
+            color: #777;
+            font-size: 0.8rem;
+        }
+
+        /* Glitch effect on hover */
+        .glitch-hover:hover {
+            text-shadow: 2px 0 var(--neon-pink), -2px 0 var(--sport-green);
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="glitch-hover">MINGKUN</h1>
+        <div class="subtitle">Assistant Professor</div>
+        <div class="uni-tag">BEIJING SPORT UNIVERSITY</div>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#interests">Interests</a>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Projects</a>
+    </nav>
+
+    <div class="container">
+        
+        <section id="about">
+            <h2>// 01. PLAYER PROFILE</h2>
+            <div class="card">
+                <p>Welcome. I am an Assistant Professor at Beijing Sport University (BSU). My work intersects the dynamics of sports science, data analysis, and academic rigor. I am dedicated to pushing the boundaries of sports research through innovative methodologies.</p>
+                <br>
+                <p style="color: var(--neon-blue)"><strong>> Status:</strong> Active Researcher</p>
+                <p style="color: var(--neon-blue)"><strong>> Location:</strong> Beijing, China</p>
+            </div>
+        </section>
+
+        <section id="interests">
+            <h2>// 02. RESEARCH SPECS</h2>
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-value">DATA</div>
+                    <div class="stat-label">Sports Analytics</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-value">PHYS</div>
+                    <div class="stat-label">Physiology</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-value">TECH</div>
+                    <div class="stat-label">Cyber-Sport</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-value">EDU</div>
+                    <div class="stat-label">Pedagogy</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="publications">
+            <h2>// 03. PUBLICATION LOG</h2>
+            
+            <div class="card">
+                <div class="paper-title">Optimizing Athlete Performance via Machine Learning Algorithms</div>
+                <div class="paper-meta">JOURNAL OF SPORTS SCIENCE • 2025</div>
+                <p>An investigation into predictive models for injury prevention in high-performance athletes.</p>
+            </div>
+
+            <div class="card">
+                <div class="paper-title">The Digital Turn in Physical Education</div>
+                <div class="paper-meta">BSU ACADEMIC REVIEW • 2024</div>
+                <p>Analyzing the impact of AR/VR technologies in modern sports curriculum.</p>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>// 04. ACTIVE MISSIONS</h2>
+            
+            <div class="card" style="border-left: 5px solid var(--sport-green);">
+                <div class="paper-title">[WORKING PAPER] Urban Sports Infrastructure Analysis</div>
+                <p>Using GIS data to map accessibility of sports facilities in Beijing.</p>
+            </div>
+            
+            <div class="card" style="border-left: 5px solid var(--neon-pink);">
+                <div class="paper-title">[PROJECT] Smart Wearables Validation</div>
+                <p>Cross-referencing consumer wearable data with lab-grade equipment.</p>
+            </div>
+        </section>
+        
+        <section id="contact">
+            <h2>// 05. ESTABLISH LINK</h2>
+            <p><strong>Email:</strong> mingkun@bsu.edu.cn (Placeholder)</p>
+            <p><strong>Office:</strong> Beijing Sport University Campus</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>SYSTEM ONLINE: 2025 | DESIGNED FOR MINGKUN</p>
+    </footer>
+
+</body>
+</html>
